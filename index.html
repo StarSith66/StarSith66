@@ -5,25 +5,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>StarSith66 | El Lado Oscuro</title>
-
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
-body {background-color: #080808;
-    color: white;
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
 }
 
 header {
-  background: #111;
   padding: 22px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 2px solid #a00000;
+  background: #111;
+  border-bottom: 1px solid #7c0000;
 }
 
 .logo {
@@ -37,6 +34,7 @@ nav a {
   color: white;
   text-decoration: none;
   margin-left: 15px;
+  font-size: 14px;
 }
 
 .hero {
@@ -46,61 +44,63 @@ nav a {
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 30px 20px;
-  background: radial-gradient(
-    ellipse at bottom,
-    #a21b00,
-    #360700 35%,
-    #080808 75%
-  );
+  padding: 35px 20px;
+  background:
+    radial-gradient(ellipse at bottom, #8b1000 0%, #300700 25%, #080808 70%);
 }
 
 .hero h1 {
-  font-size: clamp(42px, 10vw, 80px);
-  color: #ff2525;
-  text-shadow: 0 0 20px red, 0 0 45px darkred;
+  font-size: clamp(42px, 10vw, 76px);
+  color: #ff2929;
+  text-shadow: 0 0 15px #f00, 0 0 40px #8b0000;
+  letter-spacing: 3px;
 }
 
 .hero h2 {
-  margin-top: 20px;
+  margin-top: 15px;
+  font-size: 22px;
   letter-spacing: 3px;
 }
 
 .hero p {
+  margin: 22px auto;
+  color: #ccc;
   max-width: 550px;
-  margin: 25px auto;
-  line-height: 1.8;
-  color: #ddd;
+  line-height: 1.7;
 }
 
 .button {
   display: inline-block;
-  padding: 14px 28px;
+  padding: 14px 27px;
   background: #a00000;
   color: white;
   text-decoration: none;
-  border: 1px solid red;
+  border: 1px solid #ff3030;
   border-radius: 5px;
-  margin-top: 20px;
   font-weight: bold;
+  margin-top: 15px;
+}
+
+.button:hover {
+  background: #ed1717;
 }
 
 section {
-  padding: 70px 20px;
+  padding: 65px 20px;
   text-align: center;
 }
 
 section h2 {
-  color: #ff2929;
+  color: #ff3030;
   font-size: 30px;
-  margin-bottom: 25px;
+  margin-bottom: 22px;
 }
 
 section p {
   color: #ccc;
+  line-height: 1.8;
   max-width: 650px;
   margin: auto;
-  line-height: 1.8;
 }
 
 .cards {
@@ -113,34 +113,29 @@ section p {
 
 .card {
   background: #151515;
-  border: 1px solid #790000;
+  border: 1px solid #680000;
   border-radius: 10px;
-  padding: 30px;
+  padding: 28px;
   width: 260px;
 }
 
 .card h3 {
   color: #ff3030;
-  margin-bottom: 15px;
+  margin-bottom: 12px;
 }
 
 footer {
-  background: #111;
-  border-top: 1px solid #790000;
-  padding: 30px;
+  padding: 28px;
   text-align: center;
-  color: #999;
+  background: #111;
+  color: #888;
+  border-top: 1px solid #700000;
 }
 
 @media(max-width: 500px) {
-  header {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  nav a {
-    margin: 5px;
-  }
+  header { flex-direction: column; gap: 15px; }
+  nav a { margin: 0 7px; }
+  .hero { min-height: 500px; }
 }
 </style>
 </head>
@@ -157,27 +152,21 @@ footer {
 </header>
 
 <main>
-
 <div class="hero" id="inicio">
   <h1>STARSITH66</h1>
   <h2>BIENVENIDO AL LADO OSCURO</h2>
-
   <p>
     Gaming, Star Wars, entretenimiento y aventuras
     sin límites. Aquí comienza tu viaje por el
     lado oscuro de la Fuerza.
   </p>
-
-  <a class="button" href="#contenido">
-    DESCUBRE MI MUNDO
-  </a>
+  <a class="button" href="#contenido">DESCUBRE MI MUNDO</a>
 </div>
 
 <section id="sobre">
   <h2>EL PODER TIENE UN NOMBRE</h2>
-
   <p>
-    Soy StarSith66, apasionado por los videojuegos,
+    Soy StarSith66. Un apasionado de los videojuegos,
     Star Wars y el entretenimiento.
     Este es mi espacio para compartir aventuras,
     experiencias y momentos inolvidables.
@@ -186,50 +175,29 @@ footer {
 
 <section id="contenido">
   <h2>MI UNIVERSO</h2>
-
   <div class="cards">
-
     <div class="card">
       <h3>🎮 GAMING</h3>
-      <p>
-        Videojuegos, construcciones,
-        aventuras y directos.
-      </p>
+      <p>Videojuegos, construcciones, aventuras y directos.</p>
     </div>
-
     <div class="card">
       <h3>🔥 STAR WARS</h3>
-      <p>
-        El lado oscuro, los Sith
-        y el poder de la Fuerza.
-      </p>
+      <p>El lado oscuro, los Sith y el poder de la Fuerza.</p>
     </div>
-
     <div class="card">
       <h3>🎬 ENTRETENIMIENTO</h3>
-      <p>
-        Reacciones, experiencias
-        y momentos especiales.
-      </p>
+      <p>Reacciones, experiencias y momentos especiales.</p>
     </div>
-
   </div>
 </section>
 
 <section>
   <h2>QUE EL PODER TE ACOMPAÑE</h2>
-
-  <p>
-    Gracias por visitar el universo StarSith66.
-  </p>
-
-  <a class="button"
-     href="https://www.youtube.com/results?search_query=StarSith66"
-     target="_blank">
+  <p>Gracias por visitar el universo StarSith66.</p>
+  <a class="button" href="https://www.youtube.com/results?search_query=StarSith66" target="_blank">
     VISITA MI YOUTUBE
   </a>
 </section>
-
 </main>
 
 <footer>
